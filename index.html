@@ -177,7 +177,7 @@ nav.bottom button[aria-current=page] .ic{background:var(--accent-soft)}
 <script>
 'use strict';
 /* =========================================================================
-   MineReady — contractor documents for mine site access (v1.0)
+   MineReady: contractor documents for mine site access (v1.0)
    - Each signed-in account's records live under data/users/<id>/, which the
      platform keeps private to that account (not even the artifact owner sees it).
    - Everything is rendered with textContent / DOM nodes, never innerHTML.
@@ -791,7 +791,7 @@ function viewHome(){
     kpi(ev.workers.length,'Total workers','ink', toWorkers('all')),
     kpi(ev.cleared,'Cleared for site','valid', toWorkers('cleared')),
     kpi(blockedN,'Not cleared', blockedN ? 'expired' : 'valid', toWorkers('blocked')),
-    kpi(ev.workers.length ? ev.pct + '%' : '—','Ready', ev.pct===100 ? 'valid' : ev.pct>=50 ? 'soon' : 'expired')));
+    kpi(ev.workers.length ? ev.pct + '%' : '-','Ready', ev.pct===100 ? 'valid' : ev.pct>=50 ? 'soon' : 'expired')));
   root.append(h('div',{class:'kgroup'}, 'Required documents'));
   root.append(h('div',{class:'kpis k5'}, kpi(c.valid,'Valid','valid'), kpi(c.soon,`Expiring in ${S.settings.warnDays} days`,'soon'), kpi(c.expired,'Expired','expired'), kpi(c.missing,'Missing','missing'), kpi(c.incomplete,'Incomplete','incomplete')));
   if (c.incomplete) root.append(h('div',{class:'banner warn'}, h('b',null,`${plural(c.incomplete,'required document')} ${c.incomplete===1?'is':'are'} incomplete. `),
