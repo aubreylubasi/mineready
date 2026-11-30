@@ -12,3 +12,7 @@ Live at **https://mineready.aubreylubasi.dev**
 Version 1.0.1. Privacy policy: `privacy.html`. Terms: `terms.html`.
 
 Built by Aubrey Lubasi, Ndola, Zambia. Contact: aubrey@aubreylubasi.dev
+
+## Licence
+
+All rights reserved. The code is public so it can be reviewed; see [LICENSE](LICENSE).
